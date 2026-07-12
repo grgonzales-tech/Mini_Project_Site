@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A simple mini-project website featuring semantic HTML, CSS layout, and JavaScript interactivity for a school assignment." />
+  <title>Nova Studio | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" aria-label="Nova Studio Home">Nova Studio</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow" id="greeting">Welcome!</p>
+        <h1>Clean, responsive, and interactive website project</h1>
+        <p>This mini-project demonstrates semantic HTML, CSS styling, and JavaScript features required from F1 to F7.</p>
+        <div class="hero-actions">
+          <a class="btn" href="about.html">Learn More</a>
+          <a class="btn btn-secondary" href="contact.html">Get in Touch</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Laptop on a desk with code on the screen" />
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h2>Semantic HTML</h2>
+        <p>Uses header, nav, main, section, article, and footer elements for structure and accessibility.</p>
+      </article>
+      <article class="card">
+        <h2>CSS Design</h2>
+        <p>Includes layout, typography, spacing, contrast, and responsive design for mobile and desktop screens.</p>
+      </article>
+      <article class="card">
+        <h2>JavaScript</h2>
+        <p>Features a mobile menu toggle, dynamic greeting, and contact form validation.</p>
+      </article>
+    </section>
+
+    <section class="highlight">
+      <h2>Current Date and Time</h2>
+      <p id="dateTime">Loading...</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Nova Studio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
